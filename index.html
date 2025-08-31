@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>삼위일체: 한눈에 보는 핵심 교리</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&display=swap');
+body {
+font-family: 'Noto Sans KR', sans-serif;
+background-color: #f0f4f8;
+color: #333;
+margin: 0;
+padding: 0;
+line-height: 1.6;
+}
+.container {
+max-width: 900px;
+margin: 20px auto;
+padding: 20px;
+background-color: #ffffff;
+box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+header {
+text-align: center;
+padding-bottom: 20px;
+border-bottom: 3px solid #4a90e2;
+}
+header h1 {
+color: #2c3e50;
+font-size: 2.5em;
+margin-bottom: 10px;
+}
+header p {
+font-size: 1.2em;
+color: #7f8c8d;
+}
+.section {
+margin-top: 40px;
+}
+.section h2 {
+font-size: 2em;
+color: #4a90e2;
+border-bottom: 2px solid #e0e0e0;
+padding-bottom: 10px;
+margin-bottom: 20px;
+text-align: center;
+}
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 20px;
+}
+.card {
+background-color: #f8f9fa;
+border: 1px solid #dee2e6;
+border-radius: 8px;
+padding: 20px;
+text-align: center;
+transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+transform: translateY(-5px);
+box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+.card h3 {
+margin-top: 0;
+color: #34495e;
+}
+.icon {
+font-size: 3em;
+color: #4a90e2;
+margin-bottom: 15px;
+}
+.shield-container {
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 20px;
+}
+.shield {
+position: relative;
+width: 300px;
+height: 300px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.shield-node {
+position: absolute;
+width: 80px;
+height: 80px;
+background-color: #4a90e2;
+color: white;
+border-radius: 50%;
+display: flex;
+justify-content: center;
+align-items: center;
+font-weight: bold;
+z-index: 2;
+}
+.shield-center { background-color: #2c3e50; }
+.shield-father { top: 0; left: 50%; transform: translateX(-50%); }
+.shield-son { bottom: 0; left: 15%; }
+.shield-spirit { bottom: 0; right: 15%; }
+.shield-line {
+position: absolute;
+background-color: #bdc3c7;
+height: 2px;
+z-index: 1;
+}
+.line-text {
+position: absolute;
+background-color: #ffffff;
+padding: 2px 5px;
+font-size: 0.8em;
+color: #333;
+z-index: 3;
+}
+.timeline {
+position: relative;
+padding: 20px 0;
+}
+.timeline::before {
+content: '';
+position: absolute;
+left: 50%;
+top: 0;
+bottom: 0;
+width: 3px;
+background-color: #4a90e2;
+transform: translateX(-50%);
+}
+.timeline-item {
+position: relative;
+margin-bottom: 40px;
+width: 50%;
+}
+.timeline-item:nth-child(odd) {
+left: 0;
+padding-right: 40px;
+text-align: right;
+}
+.timeline-item:nth-child(even) {
+left: 50%;
+padding-left: 40px;
+text-align: left;
+}
+.timeline-dot {
+position: absolute;
+top: 50%;
+width: 20px;
+height: 20px;
+background-color: #ffffff;
+border: 3px solid #4a90e2;
+border-radius: 50%;
+transform: translateY(-50%);
+}
+.timeline-item:nth-child(odd).timeline-dot {
+right: -10px;
+}
+.timeline-item:nth-child(even).timeline-dot {
+left: -10px;
+}
+.timeline-content {
+background-color: #f8f9fa;
+padding: 15px;
+border-radius: 8px;
+border: 1px solid #dee2e6;
+}
+.timeline-content h4 { margin: 0 0 10px 0; color: #4a90e2; }
+.comparison-table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 20px;
+}
+.comparison-table th,.comparison-table td {
+border: 1px solid #dee2e6;
+padding: 12px;
+text-align: left;
+}
+.comparison-table th {
+background-color: #4a90e2;
+color: white;
+}
+.comparison-table tr:nth-child(even) {
+background-color: #f8f9fa;
+}
+.heresy-card {
+border-left: 5px solid #e74c3c;
+}
+.heresy-card h3 { color: #e74c3c; }
+.analogy-card {
+border-left: 5px solid #f39c12;
+}
+.analogy-card h3 { color: #f39c12; }
+footer {
+text-align: center;
+margin-top: 40px;
+padding-top: 20px;
+border-top: 1px solid #e0e0e0;
+font-size: 0.9em;
+color: #7f8c8d;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<h1>삼위일체 한눈에 보기</h1>
+<p>기독교 신앙의 가장 핵심적이고 신비로운 교리 </p>
+</header>
+<div class="section">
+<h2>I. 삼위일체란 무엇인가?</h2>
+<p style="text-align: center; font-size: 1.1em;">하나님은 본질적으로 한 분이시나, 성부(聖父), 성자(聖子), 성령(聖靈)이라는 세 구별된 위격(位格)으로 영원히 존재하신다는 교리입니다.  각 위격은 온전한 하나님이시며, 권능과 영광이 동등합니다.  이는 '1=3'이라는 산술적 모순이 아니라, 신적 신비를 설명하는 신학적 표현입니다. </p>
+<div class="shield-container">
+<div class="shield">
+<div class="shield-node shield-center">하나님</div>
+<div class="shield-node shield-father">성부</div>
+<div class="shield-node shield-son">성자</div>
+<div class="shield-node shield-spirit">성령</div>
+<svg width="300" height="300" style="position:absolute; z-index:1;">
+<line x1="150" y1="150" x2="150" y2="40" stroke="#34495e" stroke-width="2"/>
+<line x1="150" y1="150" x2="85" y2="260" stroke="#34495e" stroke-width="2"/>
+<line x1="150" y1="150" x2="215" y2="260" stroke="#34495e" stroke-width="2"/>
+<line x1="150" y1="40" x2="85" y2="260" stroke="#e74c3c" stroke-width="2"/>
+<line x1="85" y1="260" x2="215" y2="260" stroke="#e74c3c" stroke-width="2"/>
+<line x1="215" y1="260" x2="150" y2="40" stroke="#e74c3c" stroke-width="2"/>
+</svg>
+<div class="line-text" style="top: 80px; left: 155px;">은/는</div>
+<div class="line-text" style="bottom: 70px; left: 90px; transform: rotate(-60deg);">은/는</div>
+<div class="line-text" style="bottom: 70px; right: 90px; transform: rotate(60deg);">은/는</div>
+<div class="line-text" style="top: 130px; left: 50px; transform: rotate(60deg);">이/가 아님</div>
+<div class="line-text" style="bottom: 20px; left: 125px;">이/가 아님</div>
+<div class="line-text" style="top: 130px; right: 50px; transform: rotate(-60deg);">이/가 아님</div>
+</div>
+</div>
+</div>
+<div class="section">
+<h2>II. 세 위격(位格)</h2>
+<div class="grid">
+<div class="card">
+<div class="icon">👑</div>
+<h3>성부 (The Father)</h3>
+<p>만물의 창조주이시며 모든 것의 근원이 되십니다. 구원의 계획을 세우시고 성자와 성령을 보내십니다. </p>
+</div>
+<div class="card">
+<div class="icon">✝️</div>
+<h3>성자 (The Son)</h3>
+<p>예수 그리스도로서 성육신하시어 인류를 구원하셨습니다. 성부와 동일한 본질을 지니신 참 하나님이십니다. </p>
+</div>
+<div class="card">
+<div class="icon">🕊️</div>
+<h3>성령 (The Holy Spirit)</h3>
+<p>신자들 안에 내주하시며 거룩하게 하시고, 구원의 역사를 각 사람에게 적용시키시는 하나님이십니다. </p>
+</div>
+</div>
+</div>
+<div class="section">
+<h2>III. 성경적 기초</h2>
+<div class="grid">
+<div class="card">
+<h3>예수의 세례</h3>
+<p>성부의 음성이 들리고, 성자는 세례를 받으시며, 성령이 비둘기같이 임하심으로써 세 위격이 뚜렷이 구별되면서도 함께 역사하심을 보여줍니다. </p>
+</div>
+<div class="card">
+<h3>지상 대위임령</h3>
+<p>"아버지와 아들과 성령의 이름(단수)으로 세례를 주라" (마태 28:19). 세 위격의 동등함과 본질적 하나됨을 명확히 증거합니다. </p>
+</div>
+</div>
+</div>
+<div class="section">
+<h2>IV. 교리의 역사적 형성</h2>
+<div class="timeline">
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+<div class="timeline-content">
+<h4>~200년: 테르툴리아누스</h4>
+<p>라틴어 '트리니타스'(Trinitas, 삼위일체) 용어를 처음 사용하고 '한 실체, 세 인격'이라는 개념을 도입했습니다. </p>
+</div>
+</div>
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+<div class="timeline-content">
+<h4>325년: 니케아 공의회</h4>
+<p>아리우스주의(성자는 피조물이라는 주장)를 이단으로 정죄하고, 성자가 성부와 '동일 본질'(Homoousios)임을 선언했습니다. </p>
+</div>
+</div>
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+<div class="timeline-content">
+<h4>381년: 콘스탄티노폴리스 공의회</h4>
+<p>성령의 완전한 신성을 확립하여 삼위일체 교리를 완성했습니다. '한 본질, 세 위격'이라는 정통 교리가 확립되었습니다. </p>
+</div>
+</div>
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+<div class="timeline-content">
+<h4>1054년: 동서 교회 대분열</h4>
+<p>성령이 '성부와 성자로부터' 발하신다는 '필리오케(Filioque)' 문구 삽입 논쟁이 주요 원인 중 하나가 되어 교회가 동방 정교회와 서방 가톨릭으로 분열되었습니다. </p>
+</div>
+</div>
+</div>
+</div>
+<div class="section">
+<h2>V. 삼위일체가 아닌 것 (주요 이단)</h2>
+<div class="grid">
+<div class="card heresy-card">
+<h3>양태론 (Modalism)</h3>
+<p>하나님이 시대에 따라 성부, 성자, 성령의 다른 '모습'으로 나타난다는 주장. 세 위격의 동시적 구별을 부인합니다. </p>
+</div>
+<div class="card heresy-card">
+<h3>아리우스주의 (Arianism)</h3>
+<p>성자는 하나님이 창조한 첫 피조물이며 성부보다 열등하다고 주장. 성자의 완전한 신성을 부인합니다. </p>
+</div>
+<div class="card heresy-card">
+<h3>부분론 (Partialism)</h3>
+<p>성부, 성자, 성령이 각각 하나님의 1/3 부분이며, 셋이 합쳐져야 완전한 하나님이 된다는 주장. 각 위격의 완전성을 부인합니다. </p>
+</div>
+<div class="card heresy-card">
+<h3>삼신론 (Tritheism)</h3>
+<p>세 위격의 구별을 너무 강조하여, 결국 세 분의 다른 신이 존재한다고 보는 주장. 유일신 신앙을 파괴합니다. </p>
+</div>
+</div>
+</div>
+<div class="section">
+<h2>VI. 잘못된 비유들</h2>
+<p style="text-align: center;">삼위일체는 신비이기에 인간의 언어나 세상의 사물로 완벽히 비유할 수 없습니다.  흔히 사용되는 비유들은 의도와 달리 이단적 오해를 낳기 쉽습니다. </p>
+<div class="grid">
+<div class="card analogy-card">
+<h3>물 (얼음, 액체, 수증기)</h3>
+<p>한 실체가 다른 '형태'로 순차적으로 존재하는 것이므로, 세 위격의 동시적 존재를 설명하지 못하고 '양태론'으로 흐릅니다. </p>
+</div>
+<div class="card analogy-card">
+<h3>세 잎 클로버</h3>
+<p>각 잎은 클로버의 '부분'일 뿐 전체가 아닙니다. 이는 각 위격이 온전한 하나님이라는 진리를 부정하는 '부분론'의 오류를 낳습니다. </p>
+</div>
+<div class="card analogy-card">
+<h3>태양 (별, 빛, 열)</h3>
+<p>빛과 열은 별에서 나오는 부차적인 것이므로, 세 위격이 동등하다는 점을 설명하지 못하고 '종속론'으로 이어질 수 있습니다. </p>
+</div>
+</div>
+</div>
+<div class="section">
+<h2>VII. 다른 유일신 종교와의 비교</h2>
+<table class="comparison-table">
+<thead>
+<tr>
+<th>특징</th>
+<th>기독교</th>
+<th>유대교</th>
+<th>이슬람</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>신관</strong></td>
+<td>삼위일체적 유일신 </td>
+<td>절대적 단일신 (쉐마) </td>
+<td>절대적 단일신 (타우히드) </td>
+</tr>
+<tr>
+<td><strong>내적 복수성</strong></td>
+<td>한 본질, 세 위격 </td>
+<td>없음 (한 위격) </td>
+<td>없음 (한 위격) </td>
+</tr>
+<tr>
+<td><strong>예수에 대한 관점</strong></td>
+<td>하나님의 아들, 참 하나님 </td>
+<td>인간 선지자, 신성 부인 </td>
+<td>위대한 선지자, 신성 부인 </td>
+</tr>
+<tr>
+<td><strong>삼위일체 비판</strong></td>
+<td>-</td>
+<td>삼신론, 우상숭배로 간주 </td>
+<td>가장 큰 죄(쉬르크)로 간주 </td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="section">
+<h2>VIII. 왜 중요한가?</h2>
+<div class="grid">
+<div class="card">
+<h3>구원</h3>
+<p>오직 완전한 하나님만이 인류를 죄에서 구원하실 수 있습니다. 성자의 완전한 신성은 우리의 구원에 필수적입니다. </p>
+</div>
+<div class="card">
+<h3>예배와 기도</h3>
+<p>우리는 성부께, 성자를 통해, 성령 안에서 기도합니다. 기독교 예배의 모든 구조는 삼위일체적입니다. </p>
+</div>
+<div class="card">
+<h3>공동체</h3>
+<p>사랑과 연합으로 하나되신 삼위 하나님은 인간 관계와 공동체가 지향해야 할 궁극적인 모델을 제시합니다. </p>
+</div>
+</div>
+</div>
+<footer>
+<p>본 인포그래픽은 삼위일체 교리에 대한 기본적인 이해를 돕기 위해 제작되었습니다.</p>
+</footer>
+</div>
+</body>
+</html>
